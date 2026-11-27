@@ -69,9 +69,38 @@ The following screenshots document my practical exercises:
 - Verified group membership using `groups`.
 
 ### 3. Account Security Checks
-- Used `id labuser` to inspect user identity and group information.
+- Used `id labuser` to inspect user identity
+-  and group information.
 - Used `getent passwd labuser` to inspect account information.
 - Used `passwd -S labuser` to check password status.
 
 ### Additional Learning Outcome
 Practised Linux system identification, user and group administration, and basic account security verification.
+
+### 4. Linux System Administration
+- Used `df -h` to monitor disk space.
+- Used `free -h` to check RAM and swap memory.
+- Used `top` to monitor running processes.
+- Used `who` to identify logged-in users.
+- Used `uptime` to check system uptime.
+- Used `hostname` to identify the system hostname.
+
+### 5. Network Administration
+- Used `ip a` to inspect network interfaces.
+- Used `ip -br a` to display network interfaces briefly.
+- Used `ping` to test internet connectivity.
+- Used `nslookup` to verify DNS resolution.
+- Inspected DNS configuration using `/etc/resolv.conf`.
+
+### 6. Storage and File Permissions
+- Used `lsblk` to inspect disks and partitions.
+- Used `ls -ld` to inspect home-directory permissions.
+- Used `ls -l /etc/passwd` to inspect file permissions.
+- Verified file ownership and access permissions.
+
+### 7. System Services
+- Used `systemctl` to inspect running services.
+- Identified 18 loaded service units.
+
+### 8. Additional Learning Outcome
+Practised Linux system monitoring, network troubleshooting, storage management, service inspection, and file permission verification.
